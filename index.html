@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | NFT preview card component</title>
+
+  <!-- বাহ্যিক সিএসএস ফাইল লিংক করার জন্য (ভবিষ্যতের জন্য) -->
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .attribution { font-size: 0.6875rem; text-align: center; margin-top: 20px; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+
+  <!-- মূল কার্ডের কন্টেইনার -->
+  <div class="card">
+    
+    <!-- কার্ডের মেইন ইমেজ -->
+    <div class="card-image-container">
+      <img src="./images/image-equilibrium.jpg" alt="Equilibrium NFT Cube" class="card-main-image">
+    </div>
+
+    <!-- কার্ডের টাইটেল ও বিবরণ -->
+    <h1 class="card-title">Equilibrium #3429</h1>
+    <p class="card-description">Our Equilibrium collection promotes balance and calm.</p>
+
+    <!-- প্রাইস এবং সময় (এক লাইনে পাশাপাশি রাখার জন্য) -->
+    <div class="card-info">
+      <div class="price">
+        <img src="./images/icon-ethereum.svg" alt="Ethereum Icon">
+        <span>0.041 ETH</span>
+      </div>
+      <div class="time">
+        <img src="./images/icon-clock.svg" alt="Clock Icon">
+        <span>3 days left</span>
+      </div>
+    </div>
+
+    <!-- নিচের দাগ বা ডিভাইডার লাইন -->
+    <hr class="divider">
+
+    <!-- ক্রিয়েটর বা প্রোফাইল সেকশন -->
+    <div class="card-author">
+      <img src="./images/image-avatar.png" alt="Jules Wyvern Avatar" class="avatar">
+      <p>Creation of <a href="#">Jules Wyvern</a></p>
+    </div>
+
+  </div>
+
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">NOOR AHASHAN KHAN</a>.
+  </footer>
+</body>
+</html>
